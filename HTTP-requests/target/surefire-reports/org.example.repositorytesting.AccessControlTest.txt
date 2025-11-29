@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.example.repositorytesting.AccessControlTest
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.02 s -- in org.example.repositorytesting.AccessControlTest
